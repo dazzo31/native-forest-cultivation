@@ -27,7 +27,7 @@ A fork of [FreezingSnail/native-flora-cultivation](https://github.com/FreezingSn
      - Midland cracked lichen → **Stingfrond**
      - Midland yellow crust & turquoise bark → **Sunnycomb**
      - Lowland & wetland dead skins → **Water cane**
-   - **Surface Isolation**: Nauvis trees never spawn or grow on Gleba; Gleba flora never spawn or grow on Nauvis. Unsupported tiles (e.g., bare rock, concrete, space platform, deep water) reject planting.
+   - **Strict Surface Isolation**: Nauvis trees never spawn or grow on Gleba; Gleba flora never spawn or grow on Nauvis. Planting tree seeds on non-native surfaces (such as Carna, Vulcanus, Fulgora, Aquilo, space platforms, or modded planets) is rejected and safely refunds the seed. Unsupported tiles (e.g., bare rock, concrete, deep water) reject planting.
 
 3. **Space Age Wood Loop & Sustainable Cultivation**:
    - Following Space Age vanilla agricultural design, harvested crops yield their native products (such as spoilage, stone, or wood) plus at least **4 Wood** (some naturally yielding up to 5 or 6 wood, and Slipstack yielding 4 stone; no free tree-seeds dropped directly).
@@ -40,7 +40,11 @@ A fork of [FreezingSnail/native-flora-cultivation](https://github.com/FreezingSn
    - **Gleba**: Living wild flora and cultivated crops absorb airborne **spores** at `-0.05/sec` and pollution at `-0.005/sec`.
    - **Operating Cycle Net Positive**: Empirical in-engine measurements verify that even accounting for agricultural tower power draw and spore emissions (4 spores/min), an active agricultural tower grove achieves strong positive net pollutant reduction compared to empty land.
 
-5. **Streamlined Factorio Space Age Integration**:
+5. **Configurable Standing Forest Delay**:
+   - Runtime-global setting `native-forest-standing-delay` (default: `5.0` minutes, adjustable `0–120` minutes in-game without restarting).
+   - Fully grown cultivated trees remain standing at 100% adult size—continuing to absorb pollution and spores—for the configured duration before Agricultural Towers clear and harvest them. Set to `0` for immediate harvest upon maturity.
+
+6. **Streamlined Factorio Space Age Integration**:
    - Clean architecture using only the vanilla `tree-seed` and vanilla recipes.
    - No custom seed inventory clutter, redundant biochamber recipes, or auxiliary menu categories.
    - Clean mod load and uninstallation footprint.
@@ -74,7 +78,7 @@ A fork of [FreezingSnail/native-flora-cultivation](https://github.com/FreezingSn
 
 ## Installation
 
-1. Place the mod folder or packaged ZIP `native-forest-cultivation_1.1.0.zip` into your Factorio `mods` directory (`%APPDATA%\Factorio\mods` on Windows).
+1. Place the mod folder or packaged ZIP `native-forest-cultivation_1.1.1.zip` into your Factorio `mods` directory (`%APPDATA%\Factorio\mods` on Windows).
 2. Enable **Native Forest Cultivation** in the in-game Mod Manager.
 3. Load any new or existing save; existing upstream 1.0.3 saves are supported seamlessly.
 

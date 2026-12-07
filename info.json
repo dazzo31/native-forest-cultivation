@@ -2,7 +2,8 @@
   "name": "native-forest-cultivation",
   "version": "1.1.1",
   "title": "Native Forest Cultivation",
-  "author": "FreezingSnail",
+  "author": "dazzo31",
+  "homepage": "https://github.com/dazzo31/native-forest-cultivation",
   "factorio_version": "2.1",
   "dependencies": ["base >= 2.0.0", "space-age >= 2.0.0"],
   "description": "Cultivate planet-appropriate native trees and Gleba flora using agricultural towers and vanilla tree seeds, reducing local airborne pollutants."
